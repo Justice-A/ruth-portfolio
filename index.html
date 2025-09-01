@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ruth Valor</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="bg-[#f5f0e6] text-[#202635] font-sans">
+    <!-- NAVBAR -->
+    <nav class="fixed top-6 left-1/2 -translate-x-1/2 z-50">
+      <div
+        class="backdrop-blur-lg bg-white/60 shadow-lg rounded-full px-6 py-3 flex gap-6 items-center border border-white/30"
+      >
+        <a
+          href="#hero"
+          class="text-[#202635] font-medium hover:text-pink-500 transition"
+          >Home</a
+        >
+        <a
+          href="#about"
+          class="text-[#202635] font-medium hover:text-pink-500 transition"
+          >About</a
+        >
+        <a
+          href="#testimonials"
+          class="text-[#202635] font-medium hover:text-pink-500 transition"
+          >Testimonials</a
+        >
+        <a
+          href="#contact"
+          class="text-[#202635] font-medium hover:text-pink-500 transition"
+          >Contact</a
+        >
+      </div>
+    </nav>
+
+    <!-- HERO -->
+    <section
+      id="hero"
+      class="relative flex flex-col justify-center items-center min-h-screen px-6 text-center overflow-hidden"
+    >
+      <div
+        class="absolute inset-0 bg-gradient-to-br from-[#f5f0e6] via-white to-[#e4e2dd] -z-10"
+      ></div>
+      <div
+        class="absolute w-64 h-64 bg-gradient-to-tr from-pink-200 to-purple-200 rounded-full blur-3xl opacity-50 top-10 left-10 animate-pulse"
+      ></div>
+      <div
+        class="absolute w-72 h-72 bg-gradient-to-tr from-blue-200 to-teal-200 rounded-full blur-3xl opacity-40 bottom-10 right-10 animate-pulse"
+      ></div>
+
+      <h1 class="text-5xl md:text-7xl font-bold mb-4 leading-tight">
+        Ruth Valor
+      </h1>
+      <p class="text-xl md:text-2xl text-gray-700 max-w-2xl mx-auto">
+        I teach Linkedin
+      </p>
+
+      <div class="mt-8 flex gap-4 justify-center">
+        <a
+          href="#about"
+          class="px-6 py-3 bg-[#202635] text-white rounded-2xl shadow-lg hover:bg-[#2c3446] transition"
+          >About Me</a
+        >
+        <a
+          href="#work"
+          class="px-6 py-3 border border-[#202635] text-[#202635] rounded-2xl hover:bg-[#202635] hover:text-white transition"
+          >My Work</a
+        >
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section
+      id="about"
+      class="relative py-20 px-6 md:px-20 bg-white rounded-t-[3rem] shadow-inner"
+    >
+      <div class="max-w-5xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+        <div class="relative">
+          <div
+            class="absolute inset-0 rounded-3xl bg-gradient-to-tr from-pink-200 to-purple-200 blur-2xl opacity-40"
+          ></div>
+          <img
+            src="./public/images/ruth.png"
+            alt="Ruth Valor"
+            class="relative rounded-3xl shadow-xl w-full object-cover"
+          />
+        </div>
+
+        <div>
+          <h2 class="text-4xl md:text-5xl font-bold mb-6">About Me</h2>
+          <p class="text-lg text-gray-700 leading-relaxed mb-6">
+            In B2B, when your product is complex and the sales cycle is long, no
+            trust means no traction. I help tech and marketing leaders build
+            LinkedIn presence that drives leads and credibility.
+          </p>
+          <p class="text-lg text-gray-700 leading-relaxed mb-6">
+            I’ve been using content to attract people since 2013, now through my
+            LinkedIn agency, helping founders and executives connect with the
+            right people.
+          </p>
+          <a
+            href="#testimonials"
+            class="inline-block mt-4 px-6 py-3 bg-[#202635] text-white rounded-2xl shadow-lg hover:bg-[#2c3446] transition"
+          >
+            See Testimonials
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section
+      id="testimonials"
+      class="relative py-20 px-6 md:px-20 bg-[#f5f0e6]"
+    >
+      <div class="max-w-5xl mx-auto text-center mb-12">
+        <h2 class="text-4xl md:text-5xl font-bold">Testimonials</h2>
+        <p class="text-lg text-gray-600 mt-4">
+          What clients are saying about working with me
+        </p>
+      </div>
+
+      <!-- unconventional slider -->
+      <div class="relative overflow-hidden">
+        <div class="flex space-x-6 animate-[slide_20s_linear_infinite]">
+          <!-- Card 1 -->
+          <div
+            class="min-w-[300px] md:min-w-[400px] bg-white rounded-3xl shadow-xl p-6"
+          >
+            <p class="text-gray-700 italic mb-4">
+              “In 3 months, a Head of BizDev got a connection request from a
+              major long-time target.”
+            </p>
+            <h4 class="font-bold text-[#202635]">Head of BizDev</h4>
+          </div>
+          <!-- Card 2 -->
+          <div
+            class="min-w-[300px] md:min-w-[400px] bg-white rounded-3xl shadow-xl p-6"
+          >
+            <p class="text-gray-700 italic mb-4">
+              “In 5 months, a CBDO landed a top-3 regional client via InMail and
+              closed the deal.”
+            </p>
+            <h4 class="font-bold text-[#202635]">Chief BizDev Officer</h4>
+          </div>
+          <!-- Card 3 -->
+          <div
+            class="min-w-[300px] md:min-w-[400px] bg-white rounded-3xl shadow-xl p-6"
+          >
+            <p class="text-gray-700 italic mb-4">
+              “After one consultation, a founder of an AI startup got warm
+              intros to a client and a growth agency.”
+            </p>
+            <h4 class="font-bold text-[#202635]">AI Startup Founder</h4>
+          </div>
+        </div>
+      </div>
+
+      <!-- slider animation -->
+      <style>
+        @keyframes slide {
+          0% {
+            transform: translateX(0);
+          }
+          100% {
+            transform: translateX(-100%);
+          }
+        }
+      </style>
+    </section>
+
+    <!-- CONTACT -->
+    <section
+      id="contact"
+      class="relative py-20 px-6 md:px-20 bg-white rounded-t-[3rem] shadow-inner"
+    >
+      <div class="max-w-5xl mx-auto text-center">
+        <h2 class="text-4xl md:text-5xl font-bold mb-6">Speaking at events:</h2>
+        <p class="text-lg text-gray-700 mb-8">
+          I delivered a presentation on a step-by-step plan for building a
+          LinkedIn presence.
+        </p>
+
+        <!-- YouTube embed -->
+        <div class="relative w-full max-w-3xl mx-auto aspect-video mb-8">
+          <iframe
+            class="w-full h-full rounded-2xl shadow-xl"
+            src="https://www.youtube.com/embed/VIDEO_ID"
+            title="YouTube video"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen
+          ></iframe>
+        </div>
+        <p class="text-lg text-gray-700 mb-12">
+          How to build a community of like-minded partners around your LinkedIn
+          profile
+        </p>
+        <h2 class="text-4xl md:text-5xl font-bold mb-6">Let’s Connect</h2>
+        <!-- Social links -->
+        <div class="flex justify-center gap-6">
+          <a
+            href="https://www.linkedin.com/pulse"
+            target="_blank"
+            class="px-6 py-3 bg-[#0077b5] text-white font-medium rounded-2xl shadow-lg hover:bg-[#005582] transition"
+          >
+            My LinkedIn Blog
+          </a>
+          <a
+            href="https://t.me/marianaten"
+            target="_blank"
+            class="px-6 py-3 bg-[#0088cc] text-white font-medium rounded-2xl shadow-lg hover:bg-[#006699] transition"
+          >
+            My Telegram Channel
+          </a>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>
